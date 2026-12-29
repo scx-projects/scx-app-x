@@ -149,7 +149,7 @@
         <scx-logging.version>0.10.0</scx-logging.version>
         <hikaricp.version>7.1.0</hikaricp.version>
         <scx-sql-mysql.version>0.10.0</scx-sql-mysql.version>
-        <testng.version>7.12.0</testng.version>
+        <testng.version>7.13.0</testng.version>
 
     </properties>
 
